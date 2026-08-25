@@ -90,7 +90,3 @@ Najważniejsze elementy projektu:
 - `models/` – zapisane modele klasyczne,
 - `models_crnn/` – zapisany model CRNN oraz informacje o klasach,
 - `reports/` – wyniki ewaluacji modeli.
-
-## Autor
-
-Projekt wykonany w ramach pracy dyplomowej.
