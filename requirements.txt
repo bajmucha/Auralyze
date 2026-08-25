@@ -7,3 +7,4 @@ tensorflow
 altair
 spotipy
 python-dotenv
+requests
