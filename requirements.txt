@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+librosa
+scikit-learn
+tensorflow
+altair
+spotipy
+python-dotenv

@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+.cache
+.vscode/
+data/audio/
+data/old_audio/

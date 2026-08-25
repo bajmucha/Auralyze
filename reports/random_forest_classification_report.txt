@@ -1,0 +1,10 @@
+              precision    recall  f1-score   support
+
+   classical       0.86      0.90      0.88        20
+      hiphop       0.78      0.90      0.84        20
+        jazz       0.86      0.60      0.71        20
+        rock       0.68      0.75      0.71        20
+
+    accuracy                           0.79        80
+   macro avg       0.79      0.79      0.78        80
+weighted avg       0.79      0.79      0.78        80

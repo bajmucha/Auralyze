@@ -1,0 +1,24 @@
+{
+  "random_forest": {
+    "accuracy": 0.7875,
+    "precision_weighted": 0.7946781479390175,
+    "recall_weighted": 0.7875,
+    "f1_weighted": 0.7838565375100692,
+    "files": {
+      "model": "models\\random_forest.pkl",
+      "classification_report": "reports\\random_forest_classification_report.txt",
+      "confusion_matrix": "reports\\random_forest_confusion_matrix.csv"
+    }
+  },
+  "gradient_boosting": {
+    "accuracy": 0.8125,
+    "precision_weighted": 0.8276307026307027,
+    "recall_weighted": 0.8125,
+    "f1_weighted": 0.8093390349487912,
+    "files": {
+      "model": "models\\gradient_boosting.pkl",
+      "classification_report": "reports\\gradient_boosting_classification_report.txt",
+      "confusion_matrix": "reports\\gradient_boosting_confusion_matrix.csv"
+    }
+  }
+}
